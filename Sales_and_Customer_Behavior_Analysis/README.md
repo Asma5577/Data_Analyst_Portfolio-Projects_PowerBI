@@ -59,9 +59,14 @@ Based on the business requirements, the dataset needed some transformations. In 
 
 **Page 2:** This page represents RFM analysis based on customer segments. It also exhibits a customer performance summary based on regions.
 
-## Dashboard Video
+## Dashboard
 
-<video controls src="Customer_behaviour_2.wmv" title="Sales Dashboard"></video>
+![Business Overview 1](image.png)
+![Business Overview 2](image-1.png)
+![RFM 1](image-2.png)
+![RFM 2](image-3.png)
+
+**Video:** <video controls src="Customer_behaviour_2.wmv" title="Title"></video>
 
 ## Note
 
